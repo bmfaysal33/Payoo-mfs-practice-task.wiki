@@ -1,0 +1,3 @@
+Welcome to the Payoo-mfs-practice-task wiki!
+
+Started working on this practice project and let's see what's waiting...
